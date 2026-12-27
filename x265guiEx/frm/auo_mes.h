@@ -452,6 +452,7 @@ enum AuoMes {
         AUO_OPTION_AQ_VAQ,
         AUO_OPTION_AQ_AUTOVAQ,
         AUO_OPTION_AQ_AUTOVAQ_DARK,
+        AUO_OPTION_AQ_AUTOVAQ_EDGE,
         AUO_OPTION_RD_0,
         AUO_OPTION_RD_1,
         AUO_OPTION_RD_2,

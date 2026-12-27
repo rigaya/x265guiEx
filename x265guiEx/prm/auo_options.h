@@ -131,6 +131,7 @@ const ENC_OPTION_STR list_aq[] = {
     { NULL, AUO_OPTION_AQ_VAQ,          L"VAQ"               },
     { NULL, AUO_OPTION_AQ_AUTOVAQ,      L"AutoVAQ"           },
     { NULL, AUO_OPTION_AQ_AUTOVAQ_DARK, L"AutoVAQ(暗部保護)" },
+    { NULL, AUO_OPTION_AQ_AUTOVAQ_EDGE, L"AutoVAQ(エッジ)" },
     { NULL, AUO_MES_UNKNOWN, NULL }
 };
 const ENC_OPTION_STR list_weightp[] = {
